@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project</title>
+    <!-- Normalize -->
+    <link rel="stylesheet" href="CSS/vendor/normalize.css">
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="CSS/vendor/bootstrap.min.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="CSS/vendor/all.min.css">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="SASS/main.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-md scrolled" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a href="#" class="navbar-brand me-4">
+                <img src="Img/colorful-letter-gradient-logo-design_474888-2309-removebg-preview.png" alt="Logo"
+                    width="40" height="30" class="d-inline-block mb-1">
+                Coding
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks"
+                aria-expanded="false">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navLinks">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#Home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#Features">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#About">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#Pricing">Pricing</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Others
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#Comments">Comments</a></li>
+                            <li><a class="dropdown-item" href="#Product">Product Information</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-primary" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <div class="landing pb-5 pt-5 position-relative d-flex justify-content-center align-items-center" id="Home">
+        <div class="container ">
+            <div class="overlay z-2 position-absolute w-100 h-100"></div>
+            <img src="Img/a-laptop-screen-showing-the-code.png.webp" alt="landImg" fetchpriority="high"
+                class=" img-fluid  h-100 w-100 position-absolute top-0 start-0 z-1">
+            <div class="content text-white position-relative z-3">
+                <div class="head">
+                    <h3 class=" fs-1 fw-bold">We Write Code ...</h3>
+                    <h3 class=" fs-1 fw-bold">We Build Future ...</h3>
+                </div>
+                <div class="sub-content ">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus atque provident doloremque voluptate
+                    ut
+                    soluta fugiat, ratione facilis animi totam cumque repudiandae repellat
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="trust">
+        <div class="container ">
+            <div class="content d-block d-md-flex justify-content-center align-items-center gap-5">
+                <h5 class="text-center">Trusted By</h5>
+                <ul class="company list-unstyled d-flex gap-4 align-items-center">
+                    <li><img class="img-fluid" src="Img/google-1-1.svg" alt=""></li>
+                    <li><img class="img-fluid" src="Img/microsoft-6.svg" alt=""></li>
+                    <li><img class="img-fluid" src="Img/stripe-3.svg" alt=""></li>
+                    <li><img class="img-fluid mt-2" src="Img/logo-amazon.svg" alt=""></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="features pt-5 pb-5 position-relative" id="Features">
+        <div class="overlay z-2 position-absolute w-100 h-100"></div>
+
+        <img src="Img/featOverlay.gif" alt="landImg" class="img-1 img-fluid w-100 position-absolute top-0 start-0 z-1">
+        <img src="Img/feat2.png" alt="landImg" class="img-2 img-fluid w-100 position-absolute start-0 z-1">
+
+        <div class="container position-relative z-3 text-white">
+            <h1 class="head text-center mb-5 fw-bold">Our Features</h1>
+            <div class="feats d-flex flex-column flex-md-row justify-content-evenly ">
+                <div class="feat p-3 pt-4 pb-4 mb-md-0 mb-4 d-flex gap-3 mt-0">
+                    <i class="fa-solid fa-3x fa-rocket  mt-1" data-type="rocket"></i>
+                    <div class="text">
+                        <h3 class="fw-bold mb-3">Fast</h3>
+                        <p class="">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quidem.
+                        </p>
+                    </div>
+                </div>
+                <div class="feat p-3 pt-4 pb-4 mb-md-0 mb-3 d-flex gap-3 mt-0 active-card">
+                    <i class="fa-solid fa-3x fa-lock mt-1" data-type="lock"></i>
+                    <div class="text">
+                        <h3 class="fw-bold mb-3">Secure</h3>
+                        <p class="">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quidem.
+                        </p>
+                    </div>
+                </div>
+                <div class="feat p-3 pt-4 pb-4 mb-md-0 mb-3 d-flex gap-3 mt-0">
+                    <i class="fa-solid fa-3x fw-bold fa-dollar-sign mt-1" data-type="dollar"></i>
+                    <div class="text">
+                        <h3 class="fw-bold mb-3">Cheap</h3>
+                        <p class="">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quidem.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="about pb-5 pt-5 position-relative" id="About">
+        <div class="overlay z-2 position-absolute w-100 h-100"></div>
+        <img src="Img/pricingOverlay.webp" alt="landImg"
+            class="img-fluid w-100 h-100 position-absolute top-0 start-0 z-1">
+
+        <div class="container position-relative z-2">
+            <div class="row g-4 text-white">
+                <div class="col-12 col-md-6">
+                    <h2 class="head fw-bold">About Us</h2>
+                    <div class="content text-white-50">
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aut id laborum animi. Nam nulla
+                            veritatis
+                            quibusdam qui adipisci laborum, quidem optio. Hic adipisci cumque enim praesentium Lorem
+                            ipsum dolor
+                            sit amet consectetur adipisicing elit. Quaerat quas alias non! Earum facere hic molestias
+                        </p>
+                    </div>
+                    <div class="rate p-4 d-flex gap-3">
+                        <div class="box p-1 text-center">
+                            <h1 class="num fw-bold" data-num="500">0</h1>
+                            <p class="text-white m-0">Happy Client</p>
+                        </div>
+                        <div class="box p-1 text-center">
+                            <h1 class="num fw-bold" data-num="100">0</h1>
+                            <p class="text-white m-0">Projects Compelted</p>
+                        </div>
+                        <div class="box p-1 text-center">
+                            <h1 class="percent fw-bold" data-num="100">0%</h1>
+                            <p class="text-white m-0">Client Satisfaction</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6">
+                    <img src="Img/about.png" class="img-fluid " alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="code pb-5 pt-5 position-relative">
+        <div class="overlay z-2 position-absolute w-100 h-100"></div>
+        <img src="Img/code.webp" alt="landImg" class="img-fluid w-100 h-100 position-absolute top-0 start-0 z-1">
+        <div class="container position-relative z-3">
+            <h1 class="head text-white text-center mb-5 fw-bold">Code Snippet Showcase</h1>
+            <div class="content d-block d-md-flex justify-content-between">
+                <div class="code-snippet p-3 mb-3 mb-md-0">
+                    <pre><code class="language-javascript mb-4 fs" ><textarea id="codeBlock" placeholder="Enter your JavaScript code here..." class="border-0 w-100"></textarea></code></pre>
+                    <div class="text-end"><button class="p-2 ps-4 pe-4 border-0 fw-bold ">Run Code</button></div>
+                </div>
+                <div class="output p-3 text-white">
+                    <h4 class="fw-bold mb-3">Output:</h4>
+                    <div class="output-area"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="price pt-5 pb-5 position-relative" id="Pricing">
+        <div class="overlay z-2 position-absolute w-100 h-100"></div>
+        <img src="Img/pricingOverlay.webp" alt="landImg"
+            class="img-1 img-fluid w-100 position-absolute top-0 start-0 z-1">
+        <img src="Img/feat2.png" alt="landImg" class="img-2 img-fluid w-100 position-absolute start-0 z-1">
+
+        <div class="container z-3 position-relative">
+            <h1 class="head text-center mb-5 fw-bold text-white">Our Pricing</h1>
+            <div class="row g-3">
+                <div class=" col-12 col-md-4">
+                    <div class="detail text-center text-white">
+                        <div class="in p-4">
+                            <h4 class="fw-bold fs-1">Plus</h4>
+                            <div class="data d-flex flex-column gap-1">
+                                <span class="num fs-1 fw-bold m-2">$10<span class="fs-3">/month</span></span>
+                                <span>Data 1 : One</span>
+                                <span>Data 2 : Two</span>
+                                <span>Data 3 : Three</span>
+                                <span>Data 4 : Four</span>
+                            </div>
+                        </div>
+                        <div class="button pt-2 pb-3"><button class="p-4 pt-2 pb-2 text-white"><span
+                                    class="fs-4 fw-bold">$10<span class="fs-5">/mon</span></span></button></div>
+                    </div>
+                </div>
+                <div class=" col-12 col-md-4">
+                    <div class="detail text-center text-white active-card position-relative">
+
+                        <div class="most position-absolute top-0 start-0 z-2">
+                            <div>
+                                Most Popular
+                            </div>
+                        </div>
+
+                        <div class="in p-4">
+                            <h4 class="fw-bold fs-1">Premium</h4>
+                            <div class="data d-flex flex-column gap-1">
+                                <span class="num fs-1 fw-bold m-2">$20<span class="fs-3">/month</span></span>
+                                <span>Data 1 : One</span>
+                                <span>Data 2 : Two</span>
+                                <span>Data 3 : Three</span>
+                                <span>Data 4 : Four</span>
+                            </div>
+                        </div>
+                        <div class="button pt-2 pb-3"><button class="p-4 pt-2 pb-2 text-white"><span
+                                    class="fs-4 fw-bold">$20<span class="fs-5">/mon</span></span></button></div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="detail text-center text-white">
+                        <div class="in p-4">
+                            <h4 class="fw-bold fs-1">Ultimate</h4>
+                            <div class="data d-flex flex-column gap-1">
+                                <span class="num fs-1 fw-bold m-2">$30<span class="fs-3">/month</span></span>
+                                <span>Data 1 : One</span>
+                                <span>Data 2 : Two</span>
+                                <span>Data 3 : Three</span>
+                                <span>Data 4 : Four</span>
+                            </div>
+                        </div>
+                        <div class="button pt-2 pb-3"><button class="p-4 pt-2 pb-2 text-white"><span
+                                    class="fs-4 fw-bold">$30<span class="fs-5">/mon</span></span></button></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="say pt-5 pb-5 position-relative" id="Comments">
+        <div class="overlay z-2 position-absolute w-100 h-100"></div>
+        <img src="Img/pricingOverlay.webp" alt="landImg"
+            class="img-fluid w-100 h-100 position-absolute top-0 start-0 z-1">
+
+        <div class="container position-relative z-3 text-white">
+            <h1 class="head text-center mb-5 fw-bold">What They Say About Us</h1>
+            <div class="card small overflow-hidden">
+                <div class="card-body d-flex gap-3 align-items-center">
+                    <img class="img-fluid rounded-circle" src="Img/avatar-03.png" alt="">
+                    <div class="text">
+                        <h5 class="card-title fw-bold">Mahmoud</h5>
+                        <p class="card-text">"Lorem ipsum dolor sit amet consectetur adipisicing
+                            elit. Quisquam, quidem."</p>
+                    </div>
+                </div>
+            </div>
+            <div class="second d-md-flex gap-3 mt-md-3">
+                <div class="card overflow-hidden mt-3 mt-md-0">
+                    <div class="card-body d-flex gap-3 align-items-center">
+                        <img class="img-fluid rounded-circle" src="Img/avatar-04.png" alt="">
+                        <div class="text">
+                            <h5 class="card-title fw-bold">Ahmed</h5>
+                            <p class="card-text ">"Lorem ipsum dolor sit amet consectetur adipisicing
+                                elit. Quisquam, quidem."</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card overflow-hidden mt-3 mt-md-0">
+                    <div class="card-body d-flex gap-3 align-items-center">
+                        <img class="img-fluid rounded-circle" src="Img/avatar-05.png" alt="">
+                        <div class="text">
+                            <h5 class="card-title fw-bold">Mohamed</h5>
+                            <p class="card-text">"Lorem ipsum dolor sit amet consectetur adipisicing
+                                elit. Quisquam, quidem."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="product pt-5 pb-5 position-relative" id="Product">
+        <div class="overlay z-2 position-absolute w-100 h-100"></div>
+        <img src="Img/pricingOverlay.webp" alt="landImg"
+            class="img-fluid w-100 h-100 position-absolute top-0 start-0 z-1">
+
+        <div class="container position-relative z-3 text-white">
+            <h1 class="head text-center mb-5 fw-bold">Product Information</h1>
+            <div class="content">
+                <ul class="heading list-unstyled d-md-flex m-0">
+                    <li class="p-2 active" data-desc="about">About</li>
+                    <li class="p-2" data-desc="history">History</li>
+                    <li class="p-2" data-desc="spec">Specification</li>
+                    <li class="p-2" data-desc="technical">Technical</li>
+                    <li class="p-2" data-desc="review">Review</li>
+                </ul>
+
+                <div class="description position-relative">
+                    <p class="p-2 pt-3 pb-3  top-0 active " data-desc="about">
+                        About Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci animi alias pariatur
+                        omnis, temporibus perspiciatis non amet excepturi fugit modi eveniet aliquid accusantium
+                        reprehenderit recusandae iure, ad error officia odit.
+                    </p>
+
+                    <p class="p-2 pt-3 pb-3 top-0" data-desc="history">
+                        History Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem debitis aliquid ipsam
+                        dignissimos quibusdam nisi ab rerum voluptas cupiditate minima itaque, nihil dolorum suscipit
+                        amet laudantium adipisci sed, eius odio.
+                    </p>
+
+                    <p class="p-2 pt-3 pb-3 top-0" data-desc="spec">
+                        Specification Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, dolorum? Corporis
+                        esse, labore quasi consectetur sequi, sed magnam eius deserunt illo earum quibusdam, iure rerum.
+                        Similique facere rerum soluta voluptate.
+                    </p>
+
+                    <p class="p-2 pt-3 pb-3 top-0" data-desc="technical">
+                        Technical Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptatibus mollitia
+                        fugiat, eum in laborum maxime iure, incidunt optio recusandae vel quidem nesciunt expedita ex
+                        obcaecati? Id excepturi inventore voluptas voluptate!
+                    </p>
+
+                    <p class="p-2 pt-3 pb-3 top-0" data-desc="review">
+                        Review Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex sapiente, itaque ratione
+                        veritatis esse deleniti minus vel reprehenderit, at numquam ad odio unde officia perferendis
+                        provident laudantium aliquid ullam. Hic.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <footer class="pt-3 pb-3 text-center bg-dark text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-sm-8 mb-2 mb-sm-0">
+                    &copy; 2026 All Rights Reserved.
+                </div>
+                <div class="col-12 col-sm-4">
+                    Designed By <span class="fs-5 fw-bold name">Mahmoud Fathy</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Bootstrap JS -->
+    <script src=" JS/vendor/bootstrap.bundle.min.js"></script>
+    <!-- Font Awesome -->
+    <script src="JS/vendor/all.min.js"></script>
+    <!-- Main JS -->
+    <script src="JS/main.js" defer></script>
+</body>
+
+</html>
